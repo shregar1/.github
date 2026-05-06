@@ -1,0 +1,19 @@
+name: CI
+
+# Manual-only — does not run on push or PR. Trigger from the Actions tab
+# or `gh workflow run ci.yml`.
+on:
+  workflow_dispatch:
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Replace these with your test/lint/build commands.
+      - name: Set up
+        run: echo "TODO — set up your toolchain (cargo, node, python, …)"
+
+      - name: Test
+        run: echo "TODO — run your tests"

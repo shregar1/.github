@@ -1,0 +1,7 @@
+{
+  "name": "Manual Node CI (workflow_dispatch only)",
+  "description": "lint + typecheck + test + build for a Node/TypeScript repo. Manual-only trigger.",
+  "iconName": "octicon code",
+  "categories": ["JavaScript", "TypeScript", "Manual"],
+  "filePatterns": ["package.json$"]
+}

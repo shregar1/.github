@@ -1,0 +1,6 @@
+{
+  "name": "Manual Deploy (workflow_dispatch only)",
+  "description": "Skeleton deploy workflow with an environment picker. Only runs when manually triggered.",
+  "iconName": "octicon rocket",
+  "categories": ["Manual", "Deployment"]
+}

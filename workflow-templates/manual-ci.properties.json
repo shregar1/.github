@@ -1,0 +1,7 @@
+{
+  "name": "Manual CI (workflow_dispatch only)",
+  "description": "Skeleton CI workflow that only runs when triggered manually. Drop your test/lint/build commands in.",
+  "iconName": "octicon check",
+  "categories": ["Manual"],
+  "filePatterns": []
+}

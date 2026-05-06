@@ -1,0 +1,27 @@
+name: Deploy
+
+# Manual-only deploy. Pick the environment when you trigger it from the
+# Actions tab or via:
+#   gh workflow run deploy.yml -f environment=prod
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Target environment'
+        required: true
+        default: 'prod'
+        type: choice
+        options: [prod, staging]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        run: echo "TODO — build artifacts"
+
+      - name: Deploy
+        run: echo "TODO — deploy to ${{ inputs.environment }}"

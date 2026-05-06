@@ -1,0 +1,7 @@
+{
+  "name": "Manual Rust CI (workflow_dispatch only)",
+  "description": "fmt + clippy + test for a Cargo workspace. Manual-only trigger.",
+  "iconName": "octicon code",
+  "categories": ["Rust", "Manual"],
+  "filePatterns": ["Cargo.toml$"]
+}
